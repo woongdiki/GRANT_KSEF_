@@ -1,0 +1,4 @@
+series,levels,n_models,spearman_rho,p,measure,unit
+"core alone, 1-30 copies",5,75,0.432,0.000109,TM,model
+"core alone, 5-30 copies",4,60,-0.113,0.391,TM,model
+"core alone, 1-30 copies",5,75,-0.84,4.9e-21,radius of gyration,model
